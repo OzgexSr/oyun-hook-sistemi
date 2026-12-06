@@ -10,13 +10,14 @@ Temel hook mekanizmaları ve eleme ilkeleri [avenoxai/hook-kutuphanesi](https://
 |---|---|
 | [AGENTS.md](AGENTS.md) | Yapay zekâ ajanları (Antigravity vb.) için yapılandırılmış çalışma kuralları ve yetki sınırları |
 | [genel/hook-mekanizmalari.md](genel/hook-mekanizmalari.md) | Türden bağımsız 14 oyun hook mekanizması, ses hook katmanı ve aksiyon/strateji/cozy uyarlama örnekleri |
-| [genel/platform-kurallari.md](genel/platform-kurallari.md) | Platform ölçüleri, güncel güvenli alanlar (`son doğrulama: 2026-12`), UTM sınırları ve metin kuralları |
+| [genel/metin-kaliplari.md](genel/metin-kaliplari.md) | X gönderi formatı ve 6 açılış kalıbı, YouTube Shorts başlık sistemi (5 hata + 4 aile), Bilibili başlık ve 18–22 sn kurgu tarifi |
+| [genel/platform-kurallari.md](genel/platform-kurallari.md) | Platform ölçüleri, güncel güvenli alanlar, UTM kuralları ve kanal stratejisi |
 | [genel/kurgu-standardi.md](genel/kurgu-standardi.md) | Temiz master akışı, Unity Recorder / DaVinci Resolve ayarları, 3 süre bandı testi ve kapak okunabilirliği |
 | [genel/puanlama-ve-eleme.md](genel/puanlama-ve-eleme.md) | Vaat testi, İsim testi, Virallik denklemi, "AI yazmış" işaretleri filtresi ve yayın öncesi kontrol listesi |
 | [oyunlar/_sablon.md](oyunlar/_sablon.md) | Yeni oyun eklendiğinde kopyalanacak boş oyun kartı şablonu |
 | [oyunlar/cozy-plates.md](oyunlar/cozy-plates.md) | Cozy Plates'e özel vaat, içerik sütunları, yasak ifadeler ve çıkış fazı takvimi |
 | [sablonlar/video-brief.md](sablonlar/video-brief.md) | Tek bir kısa video çekimi / kurgusu için standart brief şablonu |
-| [hook-bankasi.csv](hook-bankasi.csv) | ID'li (`H001`...) hook bankası: mekanizma, metin, oyun ve performans durumu (`taslak / denendi / kazanan / oldu`) |
+| [hook-bankasi.csv](hook-bankasi.csv) | ID'li (`H001`...) hook bankası: mekanizma, metin, oyun ve performans durumu (`taslak / denendi / kazanan / elendi`) |
 | [kapak/](kapak/) | `overlay-1080x1920.png` (TikTok/Shorts UI + IG 3:4) ve `overlay-1920x1080-bilibili.png` (4:3 güvenli alan) rehber katmanları |
 | [olcum/kayit.csv](olcum/kayit.csv) | Tüm paylaşımların 48–72 saatlik izlenme, tamamlanma ve Steam wishlist performans kayıt tablosu |
 | [olcum/haftalik.md](olcum/haftalik.md) | Haftalık 15 dakikalık değerlendirme: en iyi 3 / en kötü 3 ve sisteme geri beslenecek ders |

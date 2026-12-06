@@ -4,20 +4,25 @@ Bu dosya, pazarlama ve içerik üretim akışını yürüten yapay zekâ ajanlar
 
 ## 1. Okuma Sırası
 1. İlgili oyunun kartını oku: `oyunlar/<oyun-adi>.md` (ör. `oyunlar/cozy-plates.md`).
-2. Güncel platform sınırlarını kontrol et: `genel/platform-kurallari.md`.
-3. Yeni hook yazmadan önce `hook-bankasi.csv` tablosuna bak; `oldu` işaretli kalıpları tekrar etme, `kazanan` kalıplardan yeni varyasyon üret.
+2. Güncel platform sınırlarını ve metin kalıplarını kontrol et: `genel/platform-kurallari.md` ve `genel/metin-kaliplari.md`.
+3. Yeni hook yazmadan önce `hook-bankasi.csv` tablosuna bak; `elendi` işaretli kalıpları tekrar etme, `kazanan` kalıplardan yeni varyasyon üret.
 
-## 2. Kesin Yasaklar
+## 2. Yetki Sınırları
+* **Onaysız yayın yok:** Her günün video, kapak ve metin paketi kullanıcının (Özge'nin) açık onayı olmadan yayınlanmaz.
+* **Steamworks erişimi yok:** Ajanın Steamworks paneline doğrudan erişimi yoktur; wishlist ve Steam UTM verileri kullanıcı (veya kullanıcının paylaştığı dışa aktarımlar) üzerinden girilir.
+* **Rakam uydurma yasağı:** Ajan `olcum/kayit.csv` tablosuna yalnızca platform analiz ekranında bizzat gördüğü değerleri yazar; görmediği veya henüz oluşmamış hücreleri kesinlikle boş bırakır.
+
+## 3. Kesin Yasaklar
 * Oyun kartındaki `Yasak İfadeler` listesini (ör. yayıncı görüşmesi sırasında fiyat veya kesinleşmemiş çıkış tarihi) asla metin, başlık, kapak veya videoya koyma.
 * Sosyal medya metinlerinde ve yorumlarda cümle bağlamak için uzun tire (`—`) veya yapay tire (`-`) kullanma.
 * "AI yazmış" klişelerini (*immerse yourself, unleash, elevate, game-changer, ultimate*) kullanma.
 * Orijinal oyun görüntüsü veya kullanıcı onayı olmadan tıklama yemi (clickbait) vaat verme.
 
-## 3. Tarayıcı ve Yayın Doğrulama Kuralları
+## 4. Tarayıcı ve Yayın Doğrulama Kuralları
 * Paylaşım işlemlerinde kullanıcının oturumlu gerçek tarayıcısını kullan; işletim sistemi dosya seçicisini otomatik tetikleme (dosya yüklemesini kullanıcı yapar).
 * Yayın / Paylaş butonuna basmadan önce **karakter sayacının `> 0`** olduğunu ve X gönderi/yorumlarının **`< 280` karakter** sınırında kaldığını mutlaka doğrula.
 * TikTok, Instagram, X gibi editörlerde `fill` yerine gerçek klavye olayı (`type_text` / doğrulanmış metin ekleme) kullan; metnin kutuda kaldığını ve sayacın güncellendiğini teyit etmeden paylaşma.
 
-## 4. Ölçüm ve Geri Besleme Sorumluluğu
-* Yayınlanan her gönderiyi ilgili `hook_id` ve `kapak_id` ile `olcum/kayit.csv` tablosuna ekle.
-* Haftalık değerlendirmede `olcum/haftalik.md` dosyasını ve `hook-bankasi.csv` durumlarını (`denendi` → `kazanan` / `oldu`) güncelle.
+## 5. Ölçüm ve Geri Besleme Sorumluluğu
+* Yayınlanan her gönderiyi ilgili `hook_id` ve `kapak_id` (varyant harfli: `K_DEC04a`) ile `olcum/kayit.csv` tablosuna ekle.
+* Haftalık değerlendirmede `olcum/haftalik.md` başlangıç fazı kuralına uyarak `hook-bankasi.csv` durumlarını (`denendi` → `kazanan` / `elendi`) güncelle.

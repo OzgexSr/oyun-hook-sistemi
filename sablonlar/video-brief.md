@@ -14,6 +14,6 @@ Her yeni klip veya haftalık paket maddesi için doldurulur:
   1. `0.0–2.0 sn:` `...`
   2. `2.0–5.0 sn:` `...`
   3. `5.0–7.5 sn (CTA):` `Free Steam Demo · Wishlist`
-* **Kapak Karesi ve Başlık (`kapak_id`):** `[Temiz kare zaman kodu + 2–4 kelimelik başlık]`
+* **Kapak Karesi ve Başlık (`kapak_id`, varyant harfli: `K_DEC04a` / `K_DEC04b`):** `[Temiz kare zaman kodu + 2–4 kelimelik başlık]`
 * **Döngü Sonu (Loop):** `[Son kare ilk kareye bağlanıyor mu?]`
 * **UTM Kampanya Kodu:** `utm_campaign=cp_2026wXX`

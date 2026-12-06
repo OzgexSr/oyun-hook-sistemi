@@ -1,10 +1,10 @@
 # Platform Kuralları, Ölçüler ve Güvenli Alanlar
 
-> **Son doğrulama tarihi:** `2026-12` (Platform arayüzleri değiştiğinde bu tarih ve koordinatlar güncellenir.)
+> **Not:** Platform arayüzleri sık değiştiği için her platformun kendi doğrulama durumu ayrı belirtilir.
 
 ## 1. Dikey Video ve Kapak (`1080×1920`, `9:16`)
 
-TikTok, Instagram Reels ve YouTube Shorts için ortak tuval `1080×1920` pikseldir.
+TikTok, Instagram Reels ve YouTube Shorts için ortak tuval `1080×1920` pikseldir *(Instagram `3:4` ızgara ve Shorts özel kapak doğrulaması: `2026-12`)*.
 
 * **Platform Arayüz (UI) Güvenli Alanı:**
   * Üst boşluk: `y = 0..220` boş (üst sekmeler / durum çubuğu).
@@ -13,15 +13,18 @@ TikTok, Instagram Reels ve YouTube Shorts için ortak tuval `1080×1920` pikseld
   * Sol nefes payı: `x = 0..100` (`100 px`).
 * **Instagram Profil Izgarası (`3:4` dikey kırpma, Ocak 2025 sonrası güncel):**
   * Izgara görünümü `1080×1440` (`3:4`), yani `1080×1920` tuvalde **`y = 240..1680`** arası görünür.
-* **Ortak Altın Güvenli Alan (Tüm Dikey Platformlar İçin):**
+* **Ortak Altın Güvenli Alan ve 3 Bantlı Yerleşim:**
   * Tüm ana başlıklar, rozetler ve görsel odak **`x = 100..920`**, **`y = 260..1500`** içinde tutulur.
+  * **Üst bant (`y = 280..540`):** 2 ila 4 kelimelik dev kontrast başlık.
+  * **Orta odak (`y = 540..1320`):** Oyunun en parlak, doygun, net yakın plan karesi.
+  * **Alt rozet (`y = 1320..1470`):** Tek bir küçük rozet (`FREE STEAM DEMO`).
   * Rehber katmanı: `kapak/overlay-1080x1920.png`.
 * **YouTube Shorts Özel Kapağı:**
   * YouTube masaüstü ve mobilde özel Shorts kapak yüklemesini destekler. Shorts kapaklarında yerel A/B testi olmadığı için kapak karşılaştırması `olcum/kayit.csv` üzerinden yapılır. `#Shorts` etiketi zorunlu değildir ancak eklemenin zararı yoktur.
 
 ## 2. Bilibili Yatay Video ve Kapak (`1920×1080`, `16:9`)
 
-* **4:3 Ana Sayfa Kırpma Güvenli Alanı:**
+* **4:3 Ana Sayfa Kırpma Güvenli Alanı *(doğrulama bekliyor: bir sonraki Bilibili yükleme önizlemesinde teyit edilip tarih eklenecek)*:**
   * `1080` yükseklikte gerçek `4:3` genişliği `1440 px` eder → **`x = 240..1680`** ve **`y = 80..980`**.
   * Sağ alt köşe (`x = 1440..1680, y = 860..1080`) video süre etiketi için boş bırakılır.
   * Rehber katmanı: `kapak/overlay-1920x1080-bilibili.png`.
@@ -36,7 +39,7 @@ TikTok, Instagram Reels ve YouTube Shorts için ortak tuval `1080×1920` pikseld
 
 ## 4. Steam UTM ve Platform Emek Dağılımı
 
-* **UTM şeması:** `utm_source=<platform>&utm_medium=social&utm_campaign=<oyun>_2026w49&utm_content=<hook_id>`
-* **Düşük hacim eşiği uyarısı:** Steamworks dış trafik raporu yalnızca Steam'e giriş yapmış web ziyaretçilerini sayar ve minimum eşiğin altındaki UTM kombinasyonlarını gizler. Bu yüzden düşük trafikte `utm_content` değerini aşırı parçalama; haftalık kampanya veya platform bazlı temiz kodlar kullan.
+* **Aktif UTM şeması (mevcut trafik seviyesi):** `utm_source=<platform>&utm_medium=social&utm_campaign=<oyun>_2026wXX`
+* **Neden `utm_content` şimdilik yok?** Steamworks dış trafik raporu yalnızca Steam'e giriş yapmış web ziyaretçilerini sayar ve minimum eşiğin altındaki UTM kombinasyonlarını rapordan çıkarır. Aylık ziyaret birkaç yüze ulaştığında hook/kapak kırılımı için `utm_content=<hook_id>_<kapak_id>` eklenir.
 * **Emek dağılımı:** Beş platforma körlemesine eşit zaman ayırma. Aylık Steam UTM wishlist verisine göre en çok wishlist getiren 2 kanala ağırlık ver.
 * **Diğer Kanallar (Yer Tutucu):** Reddit (`r/IndieGaming`, oyuna özel alt topluluklar), Discord duyuru şablonu ve tür içi yayıncı / içerik üretici listesi.

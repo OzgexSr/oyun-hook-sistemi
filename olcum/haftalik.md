@@ -2,10 +2,14 @@
 
 Her Pazartesi 15 dakikalık değerlendirme ile doldurulur. Amaç üretilen içeriği **ölçmek ve sisteme geri beslemek**tir.
 
-## Karar Kuralları (48–72 Saat Sonrası)
+## Başlangıç Fazı Kuralı
+* Her platformda **ilk ~10 video** yalnızca taban ortalamasını (baseline) oluşturur.
+* Bu başlangıç fazı tamamlanmadan hiçbir hook `kazanan` veya `elendi` olarak işaretlenmez; tüm denemeler `denendi` durumunda kalır.
+
+## Karar Kuralları (48–72 Saat Sonrası, Taban Ortalama Oluştuktan Sonra)
 * **Ölçekle (`kazanan`):** Tamamlanma oranı veya izlenme kendi platform ortalamanın `1,5x` üzerindeyse aynı hook mekanizmasıyla 3 yeni video planla.
 * **Tut (`denendi`):** Ortalamada kaldıysa tek bir değişkeni değiştir (aynı klip + farklı hook, veya aynı hook + farklı kapak).
-* **Öldür (`oldu`):** 2 farklı denemede de ortalamanın belirgin altında kaldıysa `hook-bankasi.csv` içinde `oldu` olarak işaretle.
+* **Ele (`elendi`):** 2 farklı denemede de ortalamanın belirgin altında kaldıysa `hook-bankasi.csv` içinde `elendi` olarak işaretle.
 
 ---
 

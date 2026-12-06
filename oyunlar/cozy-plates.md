@@ -19,7 +19,7 @@
 
 ## 4. Kayıt ve Görsel Kuralları
 * **UI ve Kayıt:** Kliplerde debug/outline kapalı, UI İngilizce, yüksek doygunluk ve sıcak ışık korunur.
-* **Font ve Marka:** İngilizce kapak ve video metinlerinde `Fredoka Bold`, Çince kapak/altyazıda açık lisanslı `Noto Sans SC` (veya `Microsoft YaHei Bold`), Steam kapsülüyle uyumlu sıcak krem / altın / mercan paleti.
+* **Font ve Marka:** İngilizce kapak ve video metinlerinde `Fredoka Bold`, Çince kapak/altyazıda yalnızca açık lisanslı `Noto Sans SC`, Steam kapsülüyle uyumlu sıcak krem / altın / mercan paleti.
 * **Bilibili Notu:** Mağaza sayfası Basitleştirilmiş Çince açıklamaya sahip olmalı; oyun içi Çince durumu dürüstçe belirtilmeli.
 
 ## 5. Faz ve Takvim
