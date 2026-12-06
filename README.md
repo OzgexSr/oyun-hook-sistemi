@@ -1,25 +1,35 @@
 # Oyun Hook Sistemi (Indie Game Marketing Repo)
 
-Bağımsız oyunlar (başta **Cozy Plates**, sonrasında tüm yeni oyun projeleri) için kısa video, kapak (thumbnail), X gönderisi, YouTube Shorts ve Bilibili açılış / hook üretim ve eleme sistemi.
+Bağımsız oyunlar (**Cozy Plates** ve ileride geliştirilecek tüm yeni oyun projeleri) için kısa video, kapak (thumbnail), X, YouTube Shorts, Bilibili ve Steam pazarlama üretim, eleme ve ölçüm sistemi.
 
-Temel mekanizma ve eleme ilkeleri [avenoxai/hook-kutuphanesi](https://github.com/avenoxai/hook-kutuphanesi) (CC BY 4.0) derlemesinden uyarlanarak **bağımsız oyun pazarlamasına** (TikTok, Instagram Reels, YouTube Shorts, X, Bilibili, Steam) göre yeniden kurgulanmıştır.
+Temel hook mekanizmaları ve eleme ilkeleri [avenoxai/hook-kutuphanesi](https://github.com/avenoxai/hook-kutuphanesi) (CC BY 4.0) kaynağından uyarlanarak bağımsız oyun pazarlamasına göre genişletilmiştir.
 
 ## Klasör Yapısı
 
-| Dosya | Amaç |
+| Yol | Amaç |
 |---|---|
-| [hooklar/kisa-video-ve-kapak.md](hooklar/kisa-video-ve-kapak.md) | İlk 0,5 saniye kuralı, oyun videoları için 10 mekanizma + 12 açılış kalıbı ve yüksek tıklamalı dikey/yatay kapak formülleri |
-| [hooklar/x-ve-youtube.md](hooklar/x-ve-youtube.md) | X (Twitter) gönderi / topluluk yorum kalıpları, YouTube Shorts ve Bilibili başlık sistematiği |
-| [kontrol/puanlama-ve-uretim.md](kontrol/puanlama-ve-uretim.md) | Paylaşım öncesi 4'lü eleme (Vaat testi, İsim testi, AI izi filtresi, Virallik denklemi) ve teknik üretim kontrol listesi |
+| [AGENTS.md](AGENTS.md) | Yapay zekâ ajanları (Antigravity vb.) için yapılandırılmış çalışma kuralları ve yetki sınırları |
+| [genel/hook-mekanizmalari.md](genel/hook-mekanizmalari.md) | Türden bağımsız 14 oyun hook mekanizması, ses hook katmanı ve aksiyon/strateji/cozy uyarlama örnekleri |
+| [genel/platform-kurallari.md](genel/platform-kurallari.md) | Platform ölçüleri, güncel güvenli alanlar (`son doğrulama: 2026-12`), UTM sınırları ve metin kuralları |
+| [genel/kurgu-standardi.md](genel/kurgu-standardi.md) | Temiz master akışı, Unity Recorder / DaVinci Resolve ayarları, 3 süre bandı testi ve kapak okunabilirliği |
+| [genel/puanlama-ve-eleme.md](genel/puanlama-ve-eleme.md) | Vaat testi, İsim testi, Virallik denklemi, "AI yazmış" işaretleri filtresi ve yayın öncesi kontrol listesi |
+| [oyunlar/_sablon.md](oyunlar/_sablon.md) | Yeni oyun eklendiğinde kopyalanacak boş oyun kartı şablonu |
+| [oyunlar/cozy-plates.md](oyunlar/cozy-plates.md) | Cozy Plates'e özel vaat, içerik sütunları, yasak ifadeler ve çıkış fazı takvimi |
+| [sablonlar/video-brief.md](sablonlar/video-brief.md) | Tek bir kısa video çekimi / kurgusu için standart brief şablonu |
+| [hook-bankasi.csv](hook-bankasi.csv) | ID'li (`H001`...) hook bankası: mekanizma, metin, oyun ve performans durumu (`taslak / denendi / kazanan / oldu`) |
+| [kapak/](kapak/) | `overlay-1080x1920.png` (TikTok/Shorts UI + IG 3:4) ve `overlay-1920x1080-bilibili.png` (4:3 güvenli alan) rehber katmanları |
+| [olcum/kayit.csv](olcum/kayit.csv) | Tüm paylaşımların 48–72 saatlik izlenme, tamamlanma ve Steam wishlist performans kayıt tablosu |
+| [olcum/haftalik.md](olcum/haftalik.md) | Haftalık 15 dakikalık değerlendirme: en iyi 3 / en kötü 3 ve sisteme geri beslenecek ders |
 
-## Her Yeni Oyun veya Haftalık Paket İçin 5 Adımlık Akış
+## 6 Adımlık Üretim ve İterasyon Döngüsü
 
-1. **Tek Fikir Seç:** Her videoda tek bir duygu veya tek bir mekanik sat (ör. *stres yok*, *mevsim değişimi*, *1 mi 2 mi seçimi*, *ASMR sos/serpme*). Zayıf fikri hook kurtarmaz.
-2. **Mekanizma Eşleştir:** `hooklar/kisa-video-ve-kapak.md` içinden 1 veya 2 mekanizma seç (ör. *Ortak düşman + Zihin okuma* veya *Ödünç kanıt + Merak boşluğu*).
-3. **3 Alternatif Yaz:** Aynı klip için 3 farklı hook ve 2 farklı kapak başlığı yaz.
-4. **Eleme Testinden Geçir:** `kontrol/puanlama-ve-uretim.md` kontrol listesinden geçir; isim testini geçmeyen veya yapay/AI duran satırları ele.
-5. **Sözü İlk 2 Saniyede Tut:** Kapakta ve ilk cümlede verilen vaadi ilk 2 saniyede oyunun gerçek görüntüsüyle kanıtla; sonra Steam Demo / Wishlist CTA ile bitir.
+1. **Tek Fikir Seç:** Her videoda tek bir duygu veya tek bir mekanik sat. Zayıf fikri hook kurtarmaz.
+2. **Mekanizma Eşleştir:** `genel/hook-mekanizmalari.md` içinden 1 veya 2 mekanizma seç ve `hook-bankasi.csv` tablosuna ID ile kaydet.
+3. **3 Alternatif Yaz:** Aynı klip için 3 farklı hook ve 2 farklı kapak başlığı yaz; `sablonlar/video-brief.md` ile planla.
+4. **Eleme Testinden Geçir:** `genel/puanlama-ve-eleme.md` kontrollerinden geçir (Vaat testi, İsim testi, AI izi filtresi).
+5. **İlk 2 Saniyede Sözü Tut:** Kapak ve ilk satırdaki vaadi ilk 0,5–2 saniyede gerçek oynanış görüntüsü + ses hook'u ile kanıtla.
+6. **Ölç ve Geri Besle:** 48–72 saat sonra verileri `olcum/kayit.csv` dosyasına işle, haftalık olarak `olcum/haftalik.md` üzerinden kazananları ölçekle, kaybedenleri `hook-bankasi.csv` içinde kapat.
 
 ## Lisans ve Atıf
 
-Bu repo içi uyarlama notları kendi oyun projelerimizde serbestçe kullanılır. Temel hook mekanizmaları ve puanlama çerçevesi [avenoxai/hook-kutuphanesi](https://github.com/avenoxai/hook-kutuphanesi) (CC BY 4.0) kaynağından uyarlanmıştır.
+Temel hook mekanizmaları ve puanlama çerçevesi [avenoxai/hook-kutuphanesi](https://github.com/avenoxai/hook-kutuphanesi) (CC BY 4.0) kaynağından uyarlanmıştır.

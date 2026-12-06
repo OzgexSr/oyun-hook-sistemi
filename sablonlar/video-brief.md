@@ -1,0 +1,19 @@
+# Kısa Video Brief Şablonu
+
+Her yeni klip veya haftalık paket maddesi için doldurulur:
+
+* **Tarih / Paket:** `YYYY-AA-GG`
+* **Oyun:** `cozy-plates`
+* **Hook ID:** `H00X` (`hook-bankasi.csv` içinden)
+* **Mekanizma:** `[ör. Ortak düşman + Zihin okuma]`
+* **Süre Bandı:** `[7–9 sn / 12–15 sn / 25–35 sn]`
+* **Tek Fikir:** `[Tek cümle]`
+* **0–2 sn Kanıt Karesi:** `[Hangi klip, hangi saniyeden başlıyor?]`
+* **Ses Hook'u (0–0,5 sn):** `[Hangi SFX?]`
+* **Ekran Yazıları (satır başı max 6 kelime, min 1,5 sn):**
+  1. `0.0–2.0 sn:` `...`
+  2. `2.0–5.0 sn:` `...`
+  3. `5.0–7.5 sn (CTA):` `Free Steam Demo · Wishlist`
+* **Kapak Karesi ve Başlık (`kapak_id`):** `[Temiz kare zaman kodu + 2–4 kelimelik başlık]`
+* **Döngü Sonu (Loop):** `[Son kare ilk kareye bağlanıyor mu?]`
+* **UTM Kampanya Kodu:** `utm_campaign=cp_2026wXX`
