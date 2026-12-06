@@ -7,7 +7,8 @@ Her Pazartesi 15 dakikalık değerlendirme ile doldurulur. Amaç üretilen içer
 * Bu başlangıç fazı tamamlanmadan hiçbir hook `kazanan` veya `elendi` olarak işaretlenmez; tüm denemeler `denendi` durumunda kalır.
 
 ## Karar Kuralları (48–72 Saat Sonrası, Taban Ortalama Oluştuktan Sonra)
-* **Ölçekle (`kazanan`):** Tamamlanma oranı veya izlenme kendi platform ortalamanın `1,5x` üzerindeyse aynı hook mekanizmasıyla 3 yeni video planla.
+* **Shorts ana ölçütü:** YouTube Shorts için ana karar ölçütü `kalma_yuzde` ("İzlemeye devam edenler" oranı) değeridir; `ort_izlenen_yuzde` ve `aktif_izlenme` destekleyici metrik olarak okunur.
+* **Ölçekle (`kazanan`):** `kalma_yuzde` (Shorts için ana ölçüt), `ort_izlenen_yuzde` veya `goruntulenme` kendi platform ortalamanın `1,5x` üzerindeyse aynı hook mekanizmasıyla 3 yeni video planla.
 * **Tut (`denendi`):** Ortalamada kaldıysa tek bir değişkeni değiştir (aynı klip + farklı hook, veya aynı hook + farklı kapak).
 * **Ele (`elendi`):** 2 farklı denemede de ortalamanın belirgin altında kaldıysa `hook-bankasi.csv` içinde `elendi` olarak işaretle.
 
