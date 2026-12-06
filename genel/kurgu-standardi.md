@@ -1,12 +1,11 @@
 # Kısa Video Kurgu ve Kapak Üretim Standardı
 
-## 1. Filigransız "Temiz Master" Akışı (KRİTİK)
+## 1. İki Dikey Versiyon ve Filigransız Master Akışı (KRİTİK)
 
-* **TikTok'tan indirip diğer platformlara yükleme riski:** TikTok filigranlı videolar Instagram keşfet algoritması tarafından bastırılır ve TikTok kütüphanesindeki müziklerin lisansı diğer platformlara taşınmaz.
-* **Doğru akış:**
-  1. Kurgudan **müziksiz, filigransız tek bir temiz master** (`1080×1920`, sadece oyun içi + ASMR SFX) çıkar.
-  2. Her platforma (TikTok, Instagram Reels, YouTube Shorts, X) bu temiz master'ı yükle.
-  3. Müziği ya her platformun kendi telifsiz/yerleşik kütüphanesinden ekle ya da telif hakkı sende olan (veya tüm platformlarda geçerli lisanslı) müziği doğrudan master'a göm.
+* **TikTok'tan indirilen video yasak:** TikTok filigranlı videolar Instagram keşfet algoritması tarafından bastırılır ve TikTok kütüphanesindeki müziklerin lisansı diğer platformlara taşınmaz. **TikTok'tan indirilen videoyu hiçbir platformda kullanma.**
+* **Her paket için dikey videonun iki versiyonu üretilir (`1080×1920`, filigransız):**
+  1. `cozyplates_<tarih>_dikey_tiktok.mp4`: **Sadece ASMR ses efektleri, müzik yok.** Yalnızca TikTok'a yüklenir; müziği Özge TikTok uygulamasından ekler.
+  2. `cozyplates_<tarih>_dikey_muzikli.mp4`: **ASMR ses efektleri + Bilibili videolarında kullanılan özgün telifsiz lofi müzik (`~ -14 LUFS`).** Instagram Reels, YouTube Shorts ve X'e bu dosya yüklenir.
 
 ## 2. Süre Bandı Testi (Hipotez Odaklı)
 

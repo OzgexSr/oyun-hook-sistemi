@@ -16,4 +16,8 @@ Her yeni klip veya haftalık paket maddesi için doldurulur:
   3. `5.0–7.5 sn (CTA):` `Free Steam Demo · Wishlist`
 * **Kapak Karesi ve Başlık (`kapak_id`, varyant harfli: `K_DEC04a` / `K_DEC04b`):** `[Temiz kare zaman kodu + 2–4 kelimelik başlık]`
 * **Döngü Sonu (Loop):** `[Son kare ilk kareye bağlanıyor mu?]`
+* **Çıktı Dosyaları (`METINLER.md` dosya listesi şablonu):**
+  * `cozyplates_<tarih>_dikey_tiktok.mp4` → TikTok (sadece ASMR SFX, müzik yok)
+  * `cozyplates_<tarih>_dikey_muzikli.mp4` → Instagram Reels, YouTube Shorts, X (ASMR SFX + özgün telifsiz lofi, `~ -14 LUFS`)
+  * `cozyplates_<tarih>_bilibili.mp4` → Bilibili (18–22 sn yatay hikaye montajı + Çince altyazı + lofi + SFX)
 * **UTM Kampanya Kodu:** `utm_campaign=cp_2026wXX`
