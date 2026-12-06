@@ -10,6 +10,7 @@ Temel hook mekanizmaları ve eleme ilkeleri [avenoxai/hook-kutuphanesi](https://
 |---|---|
 | [AGENTS.md](AGENTS.md) | Yapay zekâ ajanları (Antigravity vb.) için yapılandırılmış çalışma kuralları ve yetki sınırları |
 | [genel/hook-mekanizmalari.md](genel/hook-mekanizmalari.md) | Türden bağımsız 14 oyun hook mekanizması, ses hook katmanı ve aksiyon/strateji/cozy uyarlama örnekleri |
+| [genel/aciklama-kurallari.md](genel/aciklama-kurallari.md) | Tüm platformlar için açıklama (caption) yapısı, arama kelimeleri, etiket kuralları, Shorts link kuralı ve ilk yorum sabitleme |
 | [genel/metin-kaliplari.md](genel/metin-kaliplari.md) | X gönderi formatı ve 6 açılış kalıbı, YouTube Shorts başlık sistemi (5 hata + 4 aile), Bilibili başlık ve 18–22 sn kurgu tarifi |
 | [genel/platform-kurallari.md](genel/platform-kurallari.md) | Platform ölçüleri, güncel güvenli alanlar, UTM kuralları ve kanal stratejisi |
 | [genel/kurgu-standardi.md](genel/kurgu-standardi.md) | Temiz master akışı, Unity Recorder / DaVinci Resolve ayarları, 3 süre bandı testi ve kapak okunabilirliği |

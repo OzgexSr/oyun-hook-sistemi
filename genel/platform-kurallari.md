@@ -43,3 +43,18 @@ TikTok, Instagram Reels ve YouTube Shorts için ortak tuval `1080×1920` pikseld
 * **Neden `utm_content` şimdilik yok?** Steamworks dış trafik raporu yalnızca Steam'e giriş yapmış web ziyaretçilerini sayar ve minimum eşiğin altındaki UTM kombinasyonlarını rapordan çıkarır. Aylık ziyaret birkaç yüze ulaştığında hook/kapak kırılımı için `utm_content=<hook_id>_<kapak_id>` eklenir.
 * **Emek dağılımı:** Beş platforma körlemesine eşit zaman ayırma. Aylık Steam UTM wishlist verisine göre en çok wishlist getiren 2 kanala ağırlık ver.
 * **Diğer Kanallar (Yer Tutucu):** Reddit (`r/IndieGaming`, oyuna özel alt topluluklar), Discord duyuru şablonu ve tür içi yayıncı / içerik üretici listesi.
+
+## 5. Paylaşım Saatleri ve Zamanlama (TR Saati)
+
+* **Hafta içi akışı:**
+  * Paket en geç **10:00**'a kadar hazırlanır ve `paket_kontrol.py` ile doğrulanır.
+  * Yükleme ve zamanlama işlemleri **10:00–13:00** arasında kullanıcı ile birlikte yapılır.
+* **Hafta sonu akışı:** Cumartesi ve Pazar paketleri **Cuma günü** hazırlanır, yüklenir ve aşağıdaki saatlere zamanlanır.
+* **Platform yayın saatleri (yerleşik zamanlayıcılarla):**
+  * **Bilibili:** `15:00` (`定时发布`)
+  * **TikTok:** `18:00` (TikTok Studio zamanlayıcı)
+  * **YouTube Shorts:** `18:00` (YouTube Studio zamanlayıcı)
+  * **Instagram Reels:** `18:00` (Meta Business Suite zamanlayıcı)
+  * **X:** `18:30` (X yerleşik zamanlayıcı)
+* **İlk gün zamanlayıcı testi:** Her platformun zamanlayıcısı ilk gün denenir; çalışmayan platform kullanıcıya bildirilir ve o platformda paylaşım kullanıcının müsait saatinde anında yapılır.
+* Her paylaşımın yayın saati `olcum/kayit.csv` içindeki `saat` sütununa kaydedilir.
