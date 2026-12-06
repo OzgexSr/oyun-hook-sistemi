@@ -21,5 +21,7 @@ Kalıp bulmak kolaydır, zayıf olanı elemek fark yaratır. Her video, kapak ve
 * [ ] **Fiyat yok:** Hiçbir video, kapak veya metinde çıkış fiyatı (`$4.99`, `35元` vb.) geçmiyor.
 * [ ] **Çıkış tarihi yok:** Yayıncı görüşmeleri nedeniyle kesinleşmemiş çıkış tarihi veya geri sayım yok; sadece **Free Steam Demo + Wishlist** vurgusu var.
 * [ ] **Süre kontrolü:** Dikey video `>= 6 saniye` (TikTok `<5 sn` filtresine takılmaz), Bilibili yatay video `18–22 saniye`.
-* [ ] **Kapak kontrolü:** Dikey kapak `1080×1920`, Bilibili kapağı `1920×1080` (yazılar ortadaki `4:3` güvenli alanda).
+* [ ] **Kapak ve güvenli alan kontrolü:**
+  * Dikey kapak `1080×1920`: Tüm yazılar ve rozetler **`x = 100..920`**, **`y = 300..1500`** güvenli alanında (IG `4:5` profil ızgarasında ve TikTok/Shorts UI butonlarının arkasında kesilme yok).
+  * Bilibili kapağı `1920×1080`: Tüm yazılar **`x = 285..1635`** (`4:3` güvenli alan) içinde, sağ alt köşe boş.
 * [ ] **Karakter ve yazım doğrulaması:** X metni `< 280` karakter, TikTok/Instagram/X metin kutularında sayaç (`>0`) fiilen güncellenmiş ve yayın öncesi boş olmadığı doğrulanmış.

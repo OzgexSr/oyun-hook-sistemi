@@ -24,15 +24,26 @@ Kısa oyun videosunda hook yalnızca bir cümle değildir: **ilk 0,5 saniyedeki 
 | 9 | **Sonucu göster, sonra anlat** | En güzel bitmiş sahneyi ilk 1 saniyede gösterir. | Bitmiş 4K suşi tabağı → nasıl dizildiğinin hızlı klibi. | Final boss / tam kurulu üs → 1. günden nasıl büyüdüğü. |
 | 10 | **Bedel / Kaçırma hissi** | Mevcut alışkanlığın stresini hissettirir, rahatlamayı sunar. | "Stop letting cooking games stress you out." | "Stop wasting hours on bloated menus." |
 
-## 3. Oyun Videolarında Kapak (Thumbnail) Formülü
+## 3. Oyun Videolarında Kapak (Thumbnail) Formülü ve Güvenli Alanlar
 
-* **Dikey Kapak (`1080×1920`, TikTok / Reels / Shorts):**
-  * Üst %25: 2 ila 4 kelimelik dev kontrast başlık (ör. `ZERO TIMERS`, `1 OR 2?`, `PURE PLATING`).
-  * Orta %55: Oyunun en parlak, doygun, net odak noktası (yakın plan tabak veya sıcak ışıklandırmalı oda).
-  * Alt %20: Tek bir küçük rozet (`FREE STEAM DEMO`), alt butonların arkasında kalmayacak yükseklikte (`y ~ 1520–1600`).
-* **Yatay Bilibili Kapağı (`1920×1080`, 16:9 tuval + 4:3 güvenli alan):**
-  * Tüm yazılar ve rozetler mutlaka `x = 285..1635` (ortadaki 4:3 alan) içinde kalır.
-  * Sağ alt köşe süre etiketi için tamamen boş bırakılır.
+* **Dikey Kapak (`1080×1920`, `9:16` · TikTok / Instagram Reels / YouTube Shorts):**
+  * **Platform UI Güvenli Alanı (kesilme ve buton çakışmasını önler):**
+    * Üst boşluk: `y = 0..220` boş bırakılır (üst bar / Takip Edilenler & Sizin İçin sekmeleri).
+    * Sağ boşluk: `x = 920..1080` (`160 px`) boş bırakılır (beğeni, yorum, kaydet, paylaş ikonları).
+    * Alt boşluk: `y = 1560..1920` (`360 px`) boş bırakılır (kullanıcı adı, açıklama ve müzik şeridi).
+    * Sol boşluk: `x = 0..100` (`100 px`) kenar nefes payı.
+  * **Instagram Profil Izgarası Güvenli Alanı:**
+    * Yeni `4:5` profil ızgarası (`1080×1350`): **`y = 285..1635`** arası görünür.
+    * Eski/kare `1:1` önizleme (`1080×1080`): **`y = 420..1500`** arası görünür.
+  * **Ortak Altın Güvenli Alan (Tüm Dikey Platformlar İçin):**
+    * Tüm ana başlıklar, rozetler ve görsel odak noktası **`x = 100..920`** ve **`y = 300..1500`** kutusunun içinde kalır (`1:1` kare önizlemede de başlığın kesilmemesi için ana başlık `y = 430..640`, alt rozet `y = 1320..1460` bandına konur).
+  * **Görsel Yerleşim:**
+    * Üst bant (`y = 320..560`): 2 ila 4 kelimelik dev kontrast başlık (ör. `ZERO TIMERS`, `1 OR 2?`, `PURE PLATING`).
+    * Orta odak (`y = 560..1320`): Oyunun en parlak, doygun, net yakın plan karesi.
+    * Alt rozet (`y = 1320..1460`): Tek bir küçük rozet (`FREE STEAM DEMO`).
+* **Yatay Bilibili Kapağı (`1920×1080`, `16:9` tuval + `4:3` güvenli alan):**
+  * Tüm yazılar ve rozetler mutlaka **`x = 285..1635`** ve **`y = 80..980`** (ortadaki `4:3` ana sayfa kırpma güvenli alanı) içinde kalır.
+  * Sağ alt köşe (`x = 1400..1635, y = 860..1080`) süre etiketi için tamamen boş bırakılır.
   * Çince büyük başlık + net kontrast (ör. `零倒计时摆盘`, `冬日雪屋 VS 雨夜咖啡馆`).
 
 ## 4. Kurgu ve Ses Standardı
