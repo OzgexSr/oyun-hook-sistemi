@@ -5,7 +5,8 @@ Bu dosya, pazarlama ve içerik üretim akışını yürüten yapay zekâ ajanlar
 ## 1. Okuma Sırası
 1. İlgili oyunun kartını oku: `oyunlar/<oyun-adi>.md` (ör. `oyunlar/cozy-plates.md`).
 2. Güncel platform sınırlarını, açıklama ve metin kalıplarını kontrol et: `genel/platform-kurallari.md`, `genel/aciklama-kurallari.md` ve `genel/metin-kaliplari.md`.
-3. Yeni hook yazmadan önce `hook-bankasi.csv` tablosuna bak; `elendi` işaretli kalıpları tekrar etme, `kazanan` kalıplardan yeni varyasyon üret.
+3. Hook yazarken mekanizmayı `genel/hook-mekanizmalari.md`, sebebini `genel/psikoloji.md` üzerinden seç; yayından önce `genel/puanlama-ve-eleme.md` kontrollerinden geçir.
+4. Yeni hook yazmadan önce `hook-bankasi.csv` tablosuna bak; `elendi` işaretli kalıpları tekrar etme, `kazanan` kalıplardan yeni varyasyon üret.
 
 ## 2. Yetki Sınırları
 * **Onaysız yayın yok:** Her günün video, kapak ve metin paketi kullanıcının (Özge'nin) açık onayı olmadan yayınlanmaz.
@@ -17,6 +18,8 @@ Bu dosya, pazarlama ve içerik üretim akışını yürüten yapay zekâ ajanlar
 * Sosyal medya metinlerinde ve yorumlarda cümle bağlamak için uzun tire (`—`) veya yapay tire (`-`) kullanma.
 * "AI yazmış" klişelerini (*immerse yourself, unleash, elevate, game-changer, ultimate*) kullanma.
 * Orijinal oyun görüntüsü veya kullanıcı onayı olmadan tıklama yemi (clickbait) vaat verme.
+* **Üretken yapay zekâ görseli / videosu kullanma** (Higgsfield, Seedance, Topview, Kling vb.). Tüm görüntü gerçek oyun kaydıdır; Steam AI beyanı "yalnızca kod desteği" şeklindedir (`genel/kurgu-standardi.md` §7).
+* Rakam uydurma kuralı hook metinleri için de geçerlidir: "40 tries", "1 year" gibi emek sayıları yalnızca Özge'nin verdiği gerçek sayılarla yazılır.
 
 ## 4. Render ve Paket Kontrol Kuralları
 * Her `ffmpeg` / Remotion render işleminin hata çıktısını `_Bot/logs/render_<tarih>.txt` dosyasına yaz.

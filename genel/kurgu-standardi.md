@@ -29,8 +29,33 @@
 * **DaVinci Resolve şablonu:** `1080×1920` timeline, üst katmanda `kapak/overlay-1080x1920.png` (render öncesi kapatılır), ses yüksekliği hedefi **`-14 LUFS`**.
 * **Gömülü altyazı / ekran yazısı:** Sesi kapalı izleyenler için kısa ekran yazısı (satır başına en fazla 6 kelime, en az 1,5 sn ekranda kalma) videonun içinde yer alır.
 
-## 4. Kapak Okunabilirlik ve Marka Tutarlılığı
+## 5. Kapak Okunabilirlik ve Marka Tutarlılığı
 
 * **%25 Boyut Testi:** Kapağı kaydetmeden önce %25 ölçekte (telefon akış boyutu) kontrol et. Başlık bu boyutta bir bakışta okunmuyorsa metni kısalt.
 * **Marka Tutarlılığı:** Tek başlık fontu, tek rozet stili ve Steam kapsülüyle aynı renk paletini kullan ki oyuncu Steam'e geçtiğinde oyunu anında tanısın. Çince kapaklar için açık lisanslı tek bir font (ör. **Noto Sans SC**) sabitle.
 * **Video içi temiz kapak karesi:** TikTok kapağı videodan kare seçerek yapıldığında yazısız, odak noktası merkezde en az 1 temiz kare planla.
+* **Alt yarı testi:** Kapağın alt yarısını kapat. Kalan kısım hâlâ konuyu (hangi yemek, hangi duygu) anlatıyor mu? Anlatmıyorsa odak karesini yukarı taşı.
+* **En çok 3 öğe:** Kapakta en fazla 3 görsel öğe (ör. tabak + 2–4 kelimelik başlık + tek rozet). Fazlası telefonda kaybolur.
+* **Kapak yazısı başlığı tekrar etmez:** Başlık "bana ne var" sorusunu cevaplar, kapak onu görsel olarak doğrular (`genel/psikoloji.md` §4).
+* **Referans topla, mekanizmayı taşı:** Her ay tür içinden 10–15 iyi performans gösteren kapak topla; görüntüyü değil, çalışma sebebini (kontrast, merak, renk bloğu) kendi oyununa taşı.
+* **Stillerin raf ömrü var:** Herkesin kopyaladığı kapak stili zayıflar. Kazanan stil de 4–6 haftada bir varyasyonla tazelenir.
+
+## 6. Açılış Sırası: Kanıt, Vaat, Plan
+
+* **Kanıt (0–2 sn):** En güzel / en tatmin edici kare. "Neden izleyeyim" sorusunun cevabı.
+* **Vaat:** Ekran yazısı veya ilk satır: bu videodan ne alacağım (rahatlama, merak cevabı, seçim).
+* **Plan:** Videonun geri kalanı vaadi adım adım tutar.
+* **Seslendirme / konuşma kullanılırsa** ilk kelime yarım saniyeden önce gelir; "Hi guys, in this video" yok. Kayıt başındaki nefesi ve boşluğu kes, video cümlenin ortasında başlıyormuş gibi olsun.
+* **Emek göster:** Mini devlog bandında süreci göster (kaç saat, kaç deneme), yalnız sonucu değil.
+
+## 7. Yardımcı Araçlar ve Görüntü Kuralı
+
+* **Görüntü kuralı (KESİN):** Tüm görüntü gerçek oyun kaydıdır. Higgsfield, Seedance, Topview, Kling vb. ile **üretken yapay zekâ görseli veya videosu kullanılmaz.** Steam AI beyanımız "yapay zekâ yalnızca kod desteği için kullanıldı" şeklindedir; Steam sayfasına giren materyalde AI görüntü kullanılırsa beyan güncellenmek zorundadır. Yapay zekâ yalnızca kurgu, kod ve metin tarafında kullanılır.
+* **Önerilen açık kaynak araçlar** (Avenox'un 250 repo incelemesinden seçildi; ayrıntı yerel çalışma klasöründe, repo dışı: `_Bot/AVENOX_REPO_SECIMI.md`):
+  * [HyperFrames](https://github.com/heygen-com/hyperframes) (Apache 2.0): HTML/CSS sahnelerini MP4'e çevirir. Kinetik vurgu yazısı, CTA son kartı ve kapak karesi render etmek için. *(Kinetik yazı yalnızca 0. kareden sonraki vurgu ve CTA kartlarında kullanılır; 0. karedeki ana hook sabit ve tam görünürdür, bkz. §3.)*
+  * [claude-motion-design](https://github.com/howseen-ai/claude-motion-design): müziğin vuruş haritasını çıkarır; lofi kesimlerini vuruşa oturtmak için.
+  * [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics): kinetik yazı ritmi ve "riskli yerleri insana dinlet" adımı.
+  * [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill): kırpma, 9:16, altyazı işlerini standartlaştırmak için.
+  * Repolar olduğu gibi kurulmaz; yalnızca işe yarayan parça alınır, fontlar ve renkler oyun kartındaki paletle kalır. `onetake` ticari lisans istediği için kullanılmaz.
+
+> §5 alt yarı / 3 öğe / referans / raf ömrü ve §6: [avenoxai/hook-kutuphanesi](https://github.com/avenoxai/hook-kutuphanesi) (CC BY 4.0) `KAYNAKLAR.md` kapak notları ve `hooklar/kisa-video.md` dosyasından uyarlandı.

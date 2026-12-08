@@ -8,7 +8,7 @@ Kısa oyun videosunda hook üç katmanda aynı anda çalışır:
 2. **Metin Hook'u:** Ekranda en fazla 6 kelimelik, %25 telefon boyutunda bile okunan net vaat veya soru.
 3. **Ses Hook'u:** İlk 0,5 saniyede dikkat çeken somut oyun sesi (sos dökülme, kılıç çınlaması, UI pop, mekanik klik, ani sessizlik).
 
-## 2. Oyunlar İçin 14 Hook Mekanizması
+## 2. Oyunlar İçin 16 Hook Mekanizması
 
 | # | Mekanizma | Ne Yapar? | Cozy / Rahatlatıcı Örnek | Aksiyon / Strateji / Diğer Tür Örneği |
 |---|---|---|---|---|
@@ -26,3 +26,15 @@ Kısa oyun videosunda hook üç katmanda aynı anda çalışır:
 | 12 | **Bug komedisi** | Komik bir geliştirme hatasını samimi şekilde paylaşır. | "I messed up the physics and the sushi launched into orbit." | "I broke the ragdoll physics and honestly I might keep it." |
 | 13 | **Yoruma video ile cevap** | İzleyici önerisini oyuna ekleyip videoyla yanıt verir. | "You asked for a rainy night window, so I added it!" | "Someone said this boss was too easy, so I gave it a phase 2." |
 | 14 | **Oyuncu / Playtest tepkisi** | Gerçek bir playtester'ın şaşkınlık veya gülümseme anını gösterir. | "Watch my friend spend 10 minutes perfecting one sushi plate." | "First time a playtester discovered the secret trapdoor." |
+| 15 | **İsimli vaat** | Soruna veya hisse bir isim koyar, çözüm vaat eder. | "There's a name for this feeling: plating calm. This is it." | "It's called input lag panic. Here's how I removed it from my game." |
+| 16 | **Çerçeve / Seviye** | Konuyu seviyeye veya merdivene çevirir; izleyici kendini bir basamağa koyar. | "Level 1 sushi plate vs Level 10 sushi plate." | "The 4 stages of every roguelike run. Most players quit at stage 2." |
+
+## 3. Mekanizma Nasıl Seçilir
+
+* **2–3 mekanizmayı üst üste koy.** Örnek: Ödünç kanıt + Merak boşluğu → "40 tries later, this is the sauce drizzle I kept."
+* **Rahatlatan içerikte** cevapsız bir soru bırak (merak, kıyas); **öğreten / devlog içerikte** bir acıyı tetikle (ortak düşman, bedel).
+* **Kanıt önce, vaat sonra.** Önce "neden bu videoyu izleyeyim" (güzel kare, rakam), sonra "ne alacağım".
+* **Bedel zaferden iyi tıklanır,** ama video bedeli gerçekten göstermeli. Göstermiyorsa tıklama yemidir.
+* Detaylı psikoloji ve tetikleyiciler: `genel/psikoloji.md`.
+
+> #15 ve #16, [avenoxai/hook-kutuphanesi](https://github.com/avenoxai/hook-kutuphanesi) `hooklar/mekanizmalar.md` (CC BY 4.0) listesinden eklendi; örnekler oyunlara göre yeniden yazıldı.
